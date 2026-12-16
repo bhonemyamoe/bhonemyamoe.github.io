@@ -951,3 +951,202 @@ h1, h2, h3 {
   font-style: normal !important;
   font-weight: 500;
 }
+
+/* ======================================
+   FINAL THEME: BURGUNDY & WARM CREAM
+====================================== */
+
+:root {
+  --navy: #6B1F35;
+  --teal: #6B1F35;
+  --gray: #A58B90;
+  --green: #6B1F35;
+  --red: #6B1F35;
+  --off-white: #F5F1E9;
+  --white: #F5F1E9;
+  --charcoal: #2B1B20;
+  --light-gray: #DED3D0;
+  --muted: #514348;
+}
+
+/* MAIN BACKGROUND */
+
+body,
+.section,
+.hero,
+.skills-section,
+.certificate-section {
+  background: #F5F1E9;
+  color: #2B1B20;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  background: #F5F1E9;
+  border-bottom: 1px solid #DED3D0;
+}
+
+.logo span,
+.logo strong,
+.nav-links a,
+.nav-links a:hover {
+  color: #6B1F35;
+}
+
+/* HEADINGS */
+
+h1, h2, h3,
+.hero-name,
+.hero-subtitle,
+.section-heading h2,
+.project-info h3 {
+  color: #6B1F35;
+}
+
+/* TEXT */
+
+p,
+.hero-description,
+.about-content p,
+.project-description,
+.skill-card li,
+.certificate-card > p:not(.certificate-issuer) {
+  color: #2B1B20;
+}
+
+/* ACCENT TEXT */
+
+.eyebrow,
+.project-category,
+.skill-number,
+.skill-card li::before,
+.certificate-number,
+.certificate-issuer,
+.project-action,
+.certificate-card a {
+  color: #6B1F35;
+}
+
+/* BUTTONS */
+
+.nav-button,
+.primary-button,
+.project-action span {
+  background: #6B1F35;
+  color: #F5F1E9;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+  background: #501628;
+}
+
+.secondary-button {
+  color: #6B1F35;
+  border-color: #6B1F35;
+}
+
+/* PROFILE PHOTO */
+
+.photo-circle {
+  background: #F5F1E9;
+  border-color: #6B1F35;
+}
+
+.photo-decoration {
+  color: #6B1F35;
+}
+
+/* ABOUT, SKILLS & CERTIFICATES */
+
+.about-section,
+.projects-section {
+  background: #F5F1E9;
+}
+
+.about-card,
+.skill-card,
+.certificate-card {
+  background: #F9F6F0;
+  border-color: #DED3D0;
+}
+
+.about-card h3,
+.skill-card h3,
+.certificate-card h3 {
+  color: #6B1F35;
+}
+
+/* PROJECTS */
+
+.project-showcase {
+  border-bottom-color: #DED3D0;
+}
+
+.project-tags {
+  border-color: #DED3D0;
+}
+
+.project-tags span {
+  color: #6B1F35;
+  border-color: #DED3D0;
+}
+
+.project-visual {
+  background: #EAE2D9;
+  border-color: #DED3D0;
+}
+
+.visual-caption {
+  background: #6B1F35;
+  color: #F5F1E9;
+}
+
+/* HOVER EFFECTS */
+
+.skill-card:hover,
+.certificate-card:hover {
+  border-color: #6B1F35;
+}
+
+/* CONTACT */
+
+.contact-section {
+  background: #6B1F35;
+  color: #F5F1E9;
+}
+
+.contact-section h2,
+.contact-section .eyebrow,
+.contact-section > p:not(.eyebrow) {
+  color: #F5F1E9;
+}
+
+.contact-section .primary-button {
+  background: #F5F1E9;
+  color: #6B1F35;
+}
+
+.contact-section .secondary-button {
+  color: #F5F1E9;
+  border-color: #F5F1E9;
+}
+
+/* FOOTER */
+
+footer {
+  border-top-color: rgba(245, 241, 233, 0.35);
+}
+
+footer p,
+footer a {
+  color: #F5F1E9;
+}
+
+/* SELECTION */
+
+::selection {
+  background: #6B1F35;
+  color: #F5F1E9;
+}
