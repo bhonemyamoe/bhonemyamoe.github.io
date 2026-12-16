@@ -925,4 +925,27 @@ footer {
   background: var(--navy);
   color: var(--white);
 }
+/* RESTORE ORIGINAL FONT STYLE */
 
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: normal;
+  font-weight: 700;
+}
+
+.logo span,
+.logo strong {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero-subtitle {
+  font-family: 'Playfair Display', serif;
+}
+
+.about-content .large-text {
+  font-family: 'Playfair Display', serif;
+}
