@@ -460,3 +460,136 @@ footer p + p {
     min-width: 200px;
   }
 }
+
+/* ==================================
+   BURGUNDY & CREAM WEBSITE THEME
+================================== */
+
+:root {
+  --blue: #7B263A;
+  --dark-blue: #54202D;
+  --muted: #756B67;
+
+  --burgundy: #7B263A;
+  --deep-burgundy: #54202D;
+  --cream: #F7F1E8;
+  --ivory: #FFFDF9;
+  --beige: #DCCBC0;
+  --charcoal: #38302F;
+}
+
+/* Main background */
+
+body {
+  background: #F7F1E8;
+  color: #38302F;
+}
+
+/* Navigation */
+
+header,
+nav {
+  background: #FFFDF9;
+  border-bottom: 1px solid #E5D9CE;
+}
+
+nav a:hover,
+nav a.active {
+  color: #7B263A;
+}
+
+/* Main headings */
+
+h1, h2, h3 {
+  color: #54202D;
+}
+
+/* Buttons */
+
+button,
+.btn,
+.hero-button {
+  background: #7B263A;
+  color: #FFFDF9;
+  border-color: #7B263A;
+}
+
+button:hover,
+.btn:hover,
+.hero-button:hover {
+  background: #54202D;
+}
+
+/* Project section */
+
+.projects-section {
+  background: #F7F1E8;
+}
+
+.project-info h3 {
+  color: #54202D;
+}
+
+.project-category {
+  color: #7B263A;
+}
+
+.project-visual {
+  background: #E9DED4;
+  box-shadow: 0 15px 40px rgba(84, 32, 45, 0.10);
+}
+
+/* Project tags */
+
+.project-tags span {
+  background: #FFFDF9;
+  border: 1px solid #DCCBC0;
+  color: #54202D;
+}
+
+/* Project links */
+
+.project-action {
+  color: #7B263A;
+}
+
+.project-action span {
+  background: #7B263A;
+  color: #FFFDF9;
+}
+
+/* Certificate cards and skill cards */
+
+.certificate-card,
+.skill-card {
+  background: #FFFDF9;
+  border: 1px solid #E5D9CE;
+  border-radius: 18px;
+}
+
+.certificate-card h3,
+.skill-card h3 {
+  color: #7B263A;
+}
+
+/* Soft backgrounds */
+
+.soft-bg {
+  background: #EFE5DA;
+}
+
+/* General links */
+
+a {
+  color: #7B263A;
+}
+
+a:hover {
+  color: #54202D;
+}
+
+/* Section dividers */
+
+.project-showcase {
+  border-bottom-color: #DCCBC0;
+}
