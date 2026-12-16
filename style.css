@@ -967,3 +967,68 @@ footer a {
   font-weight: 500;
   display: inline-block;
 }
+
+/* =================================
+   BURGUNDY & WHITE COLOR THEME
+================================= */
+
+:root {
+  --cream: #FFFFFF;
+  --burgundy: #7B263A;
+  --dark-burgundy: #54202D;
+  --light-burgundy: #F8F1F3;
+  --text-dark: #30282A;
+  --text-muted: #777174;
+}
+
+/* Main backgrounds */
+body,
+.hero,
+section {
+  background-color: #FFFFFF;
+}
+
+/* Navigation */
+header,
+.navbar,
+nav {
+  background-color: #FFFFFF;
+}
+
+/* Main headings */
+h1, h2, h3 {
+  color: #54202D;
+}
+
+/* Paragraphs */
+p {
+  color: #777174;
+}
+
+/* Buttons */
+.primary-button {
+  background-color: #7B263A;
+  color: #FFFFFF;
+}
+
+.secondary-button {
+  background-color: #FFFFFF;
+  color: #7B263A;
+  border: 1px solid #E5D5D9;
+}
+
+/* Project and certificate cards */
+.project-card,
+.certificate-card,
+.skill-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EAE3E5;
+}
+
+/* Highlight areas */
+.highlight,
+.tag,
+.skill-tag {
+  background-color: #F8F1F3;
+  color: #7B263A;
+}
