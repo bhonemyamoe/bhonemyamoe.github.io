@@ -959,3 +959,11 @@ footer a {
   }
 
 }
+
+/* Simple ampersand font */
+.simple-amp {
+  font-family: 'DM Sans', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 500;
+  display: inline-block;
+}
