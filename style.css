@@ -784,3 +784,178 @@ footer a {
   }
 
 }
+
+/* =================================
+   NEW PERSONAL HERO DESIGN
+================================= */
+
+.hero {
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  padding: 90px 8%;
+  background: #F7F1E8;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content .eyebrow {
+  position: relative;
+  padding-left: 65px;
+  color: #7B263A;
+  letter-spacing: 3px;
+}
+
+.hero-content .eyebrow::before {
+  content: "";
+  position: absolute;
+  width: 48px;
+  height: 2px;
+  background: #7B263A;
+  left: 0;
+  top: 50%;
+}
+
+.hero-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(55px, 6vw, 85px);
+  font-weight: 600;
+  line-height: 1.1;
+  color: #38302F;
+  margin: 15px 0 22px;
+  letter-spacing: -2px;
+}
+
+.hero-name span {
+  color: #7B263A;
+  font-style: italic;
+}
+
+.hero-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 2.3vw, 27px);
+  color: #54202D;
+  margin-bottom: 22px;
+  line-height: 1.4;
+}
+
+.hero-description {
+  max-width: 540px;
+  color: #766D69;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.hero-photo-area {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 480px;
+}
+
+.photo-circle {
+  width: min(100%, 400px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #DCCBC0;
+  border: 8px solid #FFFDF9;
+  outline: 1px solid #DCCBC0;
+  box-shadow: 0 15px 45px rgba(84, 32, 45, 0.12);
+  position: relative;
+  z-index: 1;
+}
+
+.photo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.photo-decoration {
+  position: absolute;
+  color: #7B263A;
+  font-size: 48px;
+  z-index: 2;
+}
+
+.decoration-one {
+  top: 35px;
+  left: 8%;
+}
+
+.decoration-two {
+  top: 100px;
+  right: 3%;
+  font-size: 60px;
+}
+
+.decoration-three {
+  bottom: 40px;
+  right: 12%;
+}
+
+/* Remove old hero card */
+
+.hero-visual {
+  display: none;
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 65px 7%;
+    gap: 35px;
+  }
+
+  .hero-content .eyebrow {
+    display: inline-block;
+  }
+
+  .hero-description {
+    margin: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-photo-area {
+    min-height: 350px;
+  }
+
+  .photo-circle {
+    width: 310px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+  .hero-name {
+    font-size: 52px;
+  }
+
+  .hero-subtitle {
+    font-size: 21px;
+  }
+
+  .photo-circle {
+    width: 260px;
+  }
+
+}
