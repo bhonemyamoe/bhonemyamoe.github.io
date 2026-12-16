@@ -949,3 +949,8 @@ h1, h2, h3 {
 .about-content .large-text {
   font-family: 'Playfair Display', serif;
 }
+.simple-amp {
+  font-family: 'DM Sans', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 500;
+}
