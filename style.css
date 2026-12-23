@@ -1506,3 +1506,8 @@ a {
     width: min(85vw, 340px);
   }
 }
+.ampersand {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
