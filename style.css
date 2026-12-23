@@ -1137,3 +1137,180 @@ footer .wrap {
     transition: none !important;
   }
 }
+
+/* =========================================
+   NEW PORTFOLIO THEME — IVORY & TAUPE
+   Applies across all website pages
+========================================= */
+
+:root {
+  --wine: #292725;
+  --white: #FBFAF8;
+  --cream: #F3F0EB;
+  --ink: #292725;
+  --line: #DCD5CD;
+
+  --taupe: #B8ADA3;
+  --beige: #E8E0D7;
+  --soft-taupe: #D6CCC2;
+}
+
+/* Main backgrounds */
+body {
+  background: var(--white);
+  color: var(--ink);
+}
+
+header {
+  background: #FBFAF8F5;
+  border-color: var(--line);
+}
+
+.hero,
+.home-hero,
+.home-about,
+.home-contact {
+  background: var(--cream);
+}
+
+/* Headings and navigation */
+h1, h2, h3,
+.logo,
+.links a:hover,
+.links a.on,
+.label {
+  color: var(--ink);
+}
+
+/* Buttons */
+.btn,
+.home-primary-btn,
+.home-contact-btn {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+}
+
+.btn.fill {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.btn:hover,
+.home-primary-btn:hover,
+.home-contact-btn:hover {
+  background: #49443F;
+  border-color: #49443F;
+  color: var(--white);
+}
+
+/* Secondary buttons */
+.home-secondary-btn {
+  color: var(--ink);
+  border-color: var(--taupe);
+}
+
+.home-secondary-btn:hover {
+  background: var(--ink);
+  color: var(--white);
+}
+
+/* Portrait and project image backgrounds */
+.frame,
+.home-project-image {
+  background: var(--beige);
+}
+
+.portrait {
+  border-radius: 12px;
+  box-shadow: 12px 12px 0 var(--soft-taupe);
+}
+
+/* Project cards and skill cards */
+.card {
+  background: var(--white);
+  border-color: var(--line);
+}
+
+.card:hover {
+  border-color: var(--taupe);
+}
+
+/* Tags and small details */
+.tags li,
+.project-tags span,
+.tools-list span {
+  background: var(--cream);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+/* Contact section */
+#contact {
+  background: var(--ink);
+  color: var(--white);
+}
+
+#contact h2 {
+  color: var(--white);
+}
+
+#contact .label {
+  color: var(--soft-taupe);
+}
+
+#contact .btn {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+#contact .btn:hover {
+  background: var(--white);
+  color: var(--ink);
+}
+
+/* Footer */
+footer,
+.home-footer {
+  background: #292725;
+  color: var(--white);
+}
+
+footer a,
+.home-footer a {
+  color: var(--white);
+}
+
+/* Home page decorative elements */
+.home-eyebrow,
+.project-category,
+.project-number,
+.project-tags span {
+  color: var(--ink);
+}
+
+.home-photo-frame {
+  box-shadow: 12px 12px 0 var(--soft-taupe);
+}
+
+.home-floating-note {
+  background: var(--white);
+  color: var(--ink);
+}
+
+/* Links and focus */
+a {
+  transition: color .25s, background .25s;
+}
+
+:focus-visible {
+  outline-color: var(--taupe);
+}
+
+/* Mobile navigation */
+@media(max-width: 900px) {
+  .links {
+    background: var(--white);
+    border-color: var(--line);
+  }
+}
