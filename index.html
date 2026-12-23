@@ -1,460 +1,61 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bhone Mya Moe - Accounting Student and Aspiring FP&A Analyst. Explore my finance projects, skills and certifications.">
-  <title>Bhone Mya Moe | Finance & FP&A Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Bhone Mya Moe</title>
+<meta name="description" content="Bhone Mya Moe, Accounting Student and Aspiring FP&A Analyst. Finance projects, skills and certifications.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<!-- NAVIGATION -->
-<header class="navbar">
-  <a href="#home" class="logo">
-    <strong>Bhone Mya Moe</strong>
-  </a>
-
-  <nav class="nav-links">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#certifications">Certificates</a>
-  </nav>
-
-  <a href="#contact" class="nav-button">Let's Connect ↗</a>
+<header>
+<nav class="wrap" aria-label="Main">
+ <a class="logo" href="index.html">Bhone Mya Moe</a>
+ <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ <ul class="links" id="links">
+  <li><a href="index.html" data-page="home">Home</a></li>
+  <li><a href="about.html" data-page="about">About Me</a></li>
+  <li><a href="skills.html" data-page="skills">Skills</a></li>
+  <li><a href="projects.html" data-page="projects">Projects</a></li>
+  <li><a href="certificates.html" data-page="certificates">Certificates</a></li>
+  <li><a href="contact.html" data-page="contact">Contact</a></li>
+ </ul>
+</nav>
 </header>
 
-
-
-<!-- HERO SECTION -->
-<section id="home" class="hero section">
-
-  <div class="hero-content">
-
-    <p class="eyebrow">HELLO, I'M</p>
-
-    <h1 class="hero-name">
-      Bhone <span>Mya Moe</span>
-    </h1>
-
-    
-<h2 class="hero-subtitle">
-  Accounting Student <span class="simple-amp">&amp;</span>
-  Aspiring FP<span class="simple-amp">&amp;</span>A Analyst
-</h2>
-
-    <p class="hero-description">
-      I am an Accounting student, 
-      pursuing a career in Financial Planning & Analysis (FP&A).
-      My interests lie in financial analysis, corporate finance, and business performance. 
-      Through hands-on financial analysis projects, I am building my ability to interpret financial data 
-      and turn it into insights that support better business decisions.
-    </p>
-
-    <div class="hero-buttons">
-      <a href="#projects" class="primary-button">
-        Explore My Projects ↗
-      </a>
-
-      <a href="#about" class="secondary-button">
-        About Me
-      </a>
-    </div>
-
-  </div>
-
-  <div class="hero-photo-area">
-    <div class="photo-circle">
-      <img src="images/profile.jpg.png"
-           alt="Bhone Mya Moe - Finance Portfolio">
-    </div>
-
-    <span class="photo-decoration decoration-one">✦</span>
-    <span class="photo-decoration decoration-two">✧</span>
-    <span class="photo-decoration decoration-three">✦</span>
-  </div>
-
+<main class="page-content">
+<section class="hero" id="home">
+<div class="wrap two">
+<div>
+<p class="label">Hello, I’m</p>
+<h1>Bhone Mya Moe</h1>
+<h2>Accounting Student <span class="amp">&amp;</span> Aspiring FP<span class="amp">&amp;</span>A Analyst</h2>
+<p class="intro">I am a third-year Accounting student at Mae Fah Luang University with a strong interest in financial analysis, corporate finance, and business performance. I enjoy working with financial data and developing my knowledge in Finance <span class="amp">&amp;</span> FP<span class="amp">&amp;</span>A.</p>
+<div class="btns">
+<a class="btn fill" href="projects.html">Explore My Projects</a>
+<a class="btn" href="about.html">About Me</a>
+</div>
+</div>
+<div class="frame portrait">
+<span>Profile photo</span>
+<img alt="Portrait of Bhone Mya Moe" src="images/profile.jpg.png"/>
+</div>
+</div>
 </section>
-
-
-
-<!-- ABOUT -->
-<section id="about" class="section about-section">
-
-  <div class="section-heading">
-    <p class="eyebrow">GET TO KNOW ME</p>
-    <h2>About Me</h2>
-  </div>
-
-  <div class="about-content">
-    <div>
-      <p class="large-text">
-        I am an Accounting student passionate about 
-        turning financial information into better business decisions.
-      </p>
-
-      <p>
-        Through academic projects and professional courses, 
-        I have built a foundation in financial analysis, corporate finance,
-        budgeting, and business performance.
-      </p>
-
-      <p>
-        I use Excel and Power BI to organize data, analyze results, and 
-        present clear insights. My goal is to build a career in finance,
-        particularly in Financial Planning & Analysis (FP&A).
-      </p>
-    </div>
-
-    <div class="about-card">
-      <p class="eyebrow">EDUCATION</p>
-      <h3>Mae Fah Luang University</h3>
-      <p>Bachelor's Degree in Accounting(In Progress)</p>
-    
-
-      <div class="about-divider"></div>
-
-      <p class="eyebrow">CAREER INTEREST</p>
-      <h3>Financial Planning <span class="simple-amp">&amp;</span> Analysis (FP&A)</h3>
-      <p>Financial Analysis · Budgeting & Forecasting · Performance Reporting</p>
-    </div>
-  </div>
-
-</section>
-
-
-<!-- SKILLS -->
-<section id="skills" class="section skills-section">
-
-  <div class="section-heading">
-    <p class="eyebrow">WHAT I CAN DO</p>
-    <h2>Skills <span class="simple-amp">&amp;</span> Expertise</h2>
-    <p>Knowledge and skills developed through academic study, professional courses, and hands-on projects.</p>
-  </div>
-
-  <div class="skills-grid">
-
-    <div class="skill-card">
-      <span class="skill-number">01</span>
-      <h3>Financial <span class="simple-amp">&amp;</span> Accounting</h3>
-      <ul>
-        <li>Financial Statement Analysis</li>
-        <li>Financial Planning & Analysis</li>
-        <li>Financial Reporting</li>
-        <li>Audit & Assurance</li>
-        <li>Tax Accounting</li>
-        <li>Financial Modeling</li>
-      </ul>
-    </div>
-
-    <div class="skill-card">
-      <span class="skill-number">02</span>
-      <h3>Technical Skills</h3>
-      <ul>
-        <li>Advanced Microsoft Excel</li>
-        <li>Three-Statement Financial Modeling</li>
-        <li>Accounting Software (Xero)</li>
-        <li>ERP Software(Odoo)</li>
-        <li>Power BI Dashboards</li>
-        <li>Data Visualization</li>
-      </ul>
-    </div>
-
-    <div class="skill-card">
-      <span class="skill-number">03</span>
-      <h3>Professional Skills</h3>
-      <ul>
-        <li>Analytical Thinking</li>
-        <li>Problem Solving</li>
-        <li>Time Management</li>
-        <li>Adaptability</li>
-        <li>Communication</li>
-        <li>Teamwork</li>
-      </ul>
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- PROJECTS -->
-<section id="projects" class="section projects-section">
-
-  <div class="section-heading">
-    <p class="eyebrow">A CLOSER LOOK AT MY WORK</p>
-    <h2>Projects <span class="simple-amp">&amp;</span> Case Studies</h2>
-    <p>Academic projects demonstrating my interest in financial analysis and business decision-making.</p>
-  </div>
-
-
-  <
-<!-- PROJECT 01 :THREE-STATEMENT MODEL -->
-<article class="project-showcase reverse">
-
-  <div class="project-info">
-    <p class="project-category">01 · FINANCIAL MODELING</p>
-
-    <h3>Three-Statement Financial Model</h3>
-
-    <p class="project-description">
-      Developed an integrated three-statement financial model for WD-40 Company in Excel, 
-      linking the income statement, balance sheet and cash flow statement to forecast performance for FY2026–FY2028.
-      The model projects revenue growth of 5.0% annually, from $620.0M in FY2025 to $717.7M in FY2028.
-      Net income is forecast to decline 4.6% in FY2026 as the effective tax rate normalises,
-      before growing by more than 5% in each of the following two years. 
-      Shareholders’ equity is projected to increase 23.9% to $332.2M.
-    </p>
-
-    <div class="project-tags">
-      <span>Financial Forecasting</span>
-      <span>Three-Statement Modeling</span>
-      <span>Financial Statement Analysis</span>
-      <span>Excel</span>
-    </div>
-
-    <a href="https://docs.google.com/spreadsheets/d/1vQunBprHyOpWh_AaremwfZK2a70NTLLu/edit?usp=drivesdk&ouid=106410569060539442852&rtpof=true&sd=true"
-         class="project-action"
-         target="_blank"6
-         rel="noopener noreferrer">
-        VIEW PROJECT <span>↗</span>
-      </a>
-    </div>
-
-  <div class="project-visual">
-    <img
-      src="images/three-statement .png"
-      alt="WD-40 Company Three-Statement Financial Model"
-    >
-    <div class="visual-caption">
-      PROJECT 01 / FINANCIAL MODELING
-    </div>
-  </div>
-
-</article>
-
-
-
-  <!-- PROJECT 02 -->
-  <article class="project-showcase reverse">
-
-    <div class="project-info">
-      <p class="project-category">02 · ESG & BUSINESS STRATEGY</p>
-
-      <h3>Krungsri ESG Makeover</h3>
-
-      <p class="project-description">
-        Analyzed sustainability challenges faced by SMEs
-        and developed an ESG support model combining
-        assessment, action planning, sustainable financing,
-        and performance monitoring.
-      </p>
-
-      <div class="project-tags">
-        <span>ESG Analysis</span>
-        <span>Business Strategy</span>
-        <span>Research</span>
-        <span>Recommendations</span>
-      </div>
-
-      <a href="YOUR_ESG_PROJECT_LINK"
-         class="project-action"
-         target="_blank"
-         rel="noopener noreferrer">
-        VIEW PROJECT <span>↗</span>
-      </a>
-    </div>
-
-    <div class="project-visual">
-      <img src="images/esg-project.png"
-           alt="Krungsri ESG Makeover Project">
-      <div class="visual-caption">PROJECT 02 / ESG STRATEGY</div>
-    </div>
-
-  </article>
-
-
-  <!-- PROJECT 03 -->
-  <article class="project-showcase">
-
-    <div class="project-info">
-      <p class="project-category">03 · BANKING & CASE COMPETITION</p>
-
-      <h3>UOB Case Competition</h3>
-
-      <p class="project-description">
-        Analyzed UOB Bank's annual financial performance,
-        compared business results, and developed strategic
-        recommendations, including a proposal for a new
-        sustainable financial product.
-      </p>
-
-      <div class="project-tags">
-        <span>Financial Analysis</span>
-        <span>Banking</span>
-        <span>Strategy</span>
-        <span>Presentation</span>
-      </div>
-
-      <a href="YOUR_UOB_PROJECT_LINK"
-         class="project-action"
-         target="_blank"
-         rel="noopener noreferrer">
-        VIEW PROJECT <span>↗</span>
-      </a>
-    </div>
-
-    <div class="project-visual">
-      <img src="images/uob-project.png"
-           alt="UOB Case Competition Project">
-      <div class="visual-caption">PROJECT 03 / CASE COMPETITION</div>
-    </div>
-
-  </article>
-
-
-  <!-- PROJECT 04 -->
-  <article class="project-showcase">
-
-    <div class="project-info">
-      <p class="project-category">01 · FINANCIAL ANALYSIS</p>
-
-      <h3>Gross Margin Analysis</h3>
-
-      <p class="project-description">
-        Developed an interactive Power BI dashboard to analyze
-        revenue, cost of goods sold, gross profit, and gross margin.
-        Explored customer preferences by coffee roast type and
-        origin, and compared annual business performance to
-        identify important trends.
-      </p>
-
-      <div class="project-tags">
-        <span>Power BI</span>
-        <span>Financial Analysis</span>
-        <span>Excel</span>
-        <span>Data Visualization</span>
-      </div>
-
-      <a href="YOUR_GROSS_MARGIN_LINK"
-         class="project-action"
-         target="_blank"
-         rel="noopener noreferrer">
-        VIEW PROJECT <span>↗</span>
-      </a>
-    </div>
-
-    <div class="project-visual">
-      <img src="images/gross-margin.png"
-           alt="Gross Margin Analysis Power BI Dashboard">
-      <div class="visual-caption">PROJECT 01 / POWER BI DASHBOARD</div>
-    </div>
-
-  </article>
-
-</section>
-
-
-<!-- CERTIFICATIONS -->
-<section id="certifications" class="section certificate-section">
-
-  <div class="section-heading">
-    <p class="eyebrow">CONTINUOUS LEARNING</p>
-    <h2>Certifications <span class="simple-amp">&amp;</span> Achievements</h2>
-    <p>Professional courses and learning experiences supporting my finance career.</p>
-  </div>
-
-  <div class="certificate-grid">
-
-    <article class="certificate-card">
-      <span class="certificate-number">01</span>
-      <p class="certificate-issuer">IBM</p>
-      <h3>Corporate Finance</h3>
-      <p>Knowledge of corporate financial concepts and analysis.</p>
-      <a href="YOUR_IBM_CORPORATE_FINANCE_LINK"
-         target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
-    </article>
-
-    <article class="certificate-card">
-      <span class="certificate-number">02</span>
-      <p class="certificate-issuer">IBM</p>
-      <h3>Financial Planning & Analysis</h3>
-      <p>Learning financial planning, forecasting, and analysis.</p>
-      <a href="YOUR_IBM_FPA_LINK"
-         target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
-    </article>
-
-    <article class="certificate-card">
-      <span class="certificate-number">03</span>
-      <p class="certificate-issuer">STARWEAVER</p>
-      <h3>Hospitality Management</h3>
-      <p>Knowledge of hospitality performance and hotel operations.</p>
-      <a href="YOUR_HOSPITALITY_LINK"
-         target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
-    </article>
-
-    <article class="certificate-card">
-      <span class="certificate-number">04</span>
-      <p class="certificate-issuer">FP&A LEARNING</p>
-      <h3>From Close to Decision</h3>
-      <p>Learning financial close, variance analysis, and forecasting.</p>
-      <a href="YOUR_CLOSE_TO_DECISION_LINK"
-         target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
-    </article>
-
-    <article class="certificate-card">
-      <span class="certificate-number">05</span>
-      <p class="certificate-issuer">COURSERA</p>
-      <h3>Mastering Hotel Accounting</h3>
-      <p>Learning hotel financial statements and income statement analysis.</p>
-      <a href="YOUR_HOTEL_ACCOUNTING_LINK"
-         target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
-    </article>
-
-  </div>
-
-</section>
-
-
-<!-- CONTACT -->
-<section id="contact" class="section contact-section">
-
-  <p class="eyebrow">LET'S CONNECT</p>
-
-  <h2>Let's Build Something<br>
-    <span>Meaningful Together.</span>
-  </h2>
-
-  <p>
-    I am interested in internship opportunities in Finance,
-    Accounting, and Financial Analysis.
-  </p>
-
-  <div class="contact-buttons">
-    <a href="mailto:YOUR_EMAIL_ADDRESS" class="primary-button">
-      Email Me ↗
-    </a>
-
-    <a href="https://www.linkedin.com/in/bhone-mya-moe-57b697413/"
-       target="_blank"
-       rel="noopener noreferrer"
-       class="secondary-button">
-      LinkedIn ↗
-    </a>
-  </div>
-
-  <footer>
-    <p>© 2026 Bhone Mya Moe · Finance & FP&A Portfolio</p>
-    <a href="#home">Back to top ↑</a>
-  </footer>
-
-</section>
-
+<div class="divider" aria-hidden="true">✦✧✦</div>
+</main>
+
+<footer>
+<div class="wrap">
+<span>© 2026 Bhone Mya Moe, Finance <span class="amp">&amp;</span> FP<span class="amp">&amp;</span>A Portfolio</span>
+<a href="index.html">Back to Home ↑</a>
+</div>
+</footer>
+
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
 </body>
 </html>
+
